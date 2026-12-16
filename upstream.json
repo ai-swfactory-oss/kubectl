@@ -1,26 +1,26 @@
 {
-  "version": "1.37.1",
+  "version": "1.37.4",
   "repack": 0,
   "assets": {
     "linux-x64": {
       "path": "bin/linux/amd64/kubectl",
-      "digest": "sha256:65691ff77eb6fa44c908b77a1082c9f092c3b9733b5cefabec0d1104890e21a8",
-      "sha512": "ff56b9d53b024d0bf4ab6a5c802936d6fd14ef33036962bd9c7202ffb21c04836781b5a2ff0394c35ba7a7aa48f21b51cfe733247672de4d89bc29602e1cc94a"
+      "digest": "sha256:dbb78632a3ce9f64c5dbe98bf4200d3063ef67f806745cdf95caf0e1497f4ca8",
+      "sha512": "86debc1289cac40f7f9297f6250e71e8140d2acb4f2c0fc3a0464cbee637adb125497b3eeb0f8afbdbc828282ad8b2e44632aa998e85c392865743a82ebfd992"
     },
     "linux-arm64": {
       "path": "bin/linux/arm64/kubectl",
-      "digest": "sha256:ff749f4b78d9c4f1ec87307df9b50119ed819e2094aa9810cb9acffc3286c8c7",
-      "sha512": "03318c3d66dd57317b4fb55919dbc9a07524380b4294bff41bf8eabcae5fbc7f951105b5b36bc7839450209c414ef9c9cf4ac0a4342cbb42617ecd5db7ac4004"
+      "digest": "sha256:266da77a984d697e61062c7e37ddfee81b95804913ea7e564a9188a04784d871",
+      "sha512": "9ae7783b1fdc67c2892ce0468c749181927944299279707ee030861cf2713c96ac6f0bb629dad6e9a6fab92b86f29ca7fc1355331d1889cd24df7f3108793e43"
     },
     "darwin-x64": {
       "path": "bin/darwin/amd64/kubectl",
-      "digest": "sha256:6851381c486ff6edd691623e3d65c87cb9a5b02887ff8fbbb38d8a031b748387",
-      "sha512": "8c412e5e9e28967eacac914f5b077ce5d38bcfd1b921b10e203563c010730c72cbfad9c3965db06d0c0e817107bf3978c0f53f86444b920ea9adf29e2119906f"
+      "digest": "sha256:c05ca5243893c412800aae8f5fbec76408775bc4df5bff20c0d174cc8a51f410",
+      "sha512": "d596a69555466d488af8de7d058ef375ba6079ec3a81d0d4d3a99a4c587319945439d42876064e2a76727fdd58f3a9798fc6c70964d4cad804d99fd2d18e1e89"
     },
     "darwin-arm64": {
       "path": "bin/darwin/arm64/kubectl",
-      "digest": "sha256:fd65982c97ddad3106754b69ffa196d0e543aa591930ae52aed1adfb92f8c77f",
-      "sha512": "0ad6cba8ef1ffdc67fc59a09044ccbe7bb21db93943c6a50c282de3b824d2d032613c614cda60be6b87d74db3d57af28080ed1dd3e051fd49479dc8b382099d3"
+      "digest": "sha256:8d1fa50cc2f7d4bce004a0fd91c3e4d25cb4f8af4ba72c0ca2f6087c594b4e70",
+      "sha512": "8ed097f8a431cf18e0bdb90c7352e89a4070870fe731a9c6fc0415086eaa068edcfa29e9a369be25e81ecb633305170d79b1d8f4dc4b11d105d1b9f7cd3cbc78"
     }
   }
 }
